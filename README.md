@@ -1,271 +1,91 @@
-<div align="center">
+<a href="https://github.com/SinUbyCosU/Game">
+<img align="right" width="145" src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Draem.png" alt="Draem">
+</a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E8D5F5,35:C9B6E4,70:A995D2,100:8274B8&height=210&section=header&text=Tanushree%20Yadav&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=as%20curious%20as%20ever.&descSize=16&descAlignY=55&animation=fadeIn" />
+# Tanushree Yadav
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=400&size=16&duration=3000&pause=1800&color=B29DDB&center=true&vCenter=true&width=550&height=35&lines=sin(u)+%2F+cos(u)+%3D+tan(u);somewhere+between+math+and+language.;probably+reading+something." alt="SinUbyCosU" />
+**Data Science & Engineering · IISER Bhopal**  
+`multilingual nlp` `mechanistic interpretability` `continual learning`
 
-<br>
+<a href="https://aclanthology.org/people/tanushree-ravindra-pratap-yadav/"><img src="https://img.shields.io/badge/ACL_Anthology-DACBF2?style=flat-square&logo=academia&logoColor=574775" /></a>
+<a href="https://orcid.org/0009-0004-0411-255X"><img src="https://img.shields.io/badge/ORCID-C7B6E6?style=flat-square&logo=orcid&logoColor=574775" /></a>
+<a href="https://medium.com/@yadav23"><img src="https://img.shields.io/badge/Medium-E8D7EE?style=flat-square&logo=medium&logoColor=574775" /></a>
+<a href="mailto:yadav23@iiserb.ac.in"><img src="https://img.shields.io/badge/Email-F0D5E3?style=flat-square&logo=gmail&logoColor=574775" /></a>
 
-**Data Science & Engineering** &nbsp; ⋆ &nbsp; **IISER Bhopal**
+I switch between Hindi and English mid-sentence so often that I ended up writing a paper about it.
 
-<sub>multilingual NLP &nbsp; · &nbsp; mechanistic interpretability &nbsp; · &nbsp; AI safety</sub>
+Most of my work involves poking around inside neural networks to understand what they've learnt, how they represent it, and what happens when you change a few things in there.
 
-<br><br>
+Currently working on **continual learning** and the rather inconvenient tendency of neural networks to forget.
 
-<a href="https://aclanthology.org/people/tanushree-ravindra-pratap-yadav/"><img src="https://img.shields.io/badge/ACL_Anthology-DCCFF1?style=flat-square&logo=academia&logoColor=5D497B" /></a>
-&nbsp;
-<a href="https://orcid.org/0009-0004-0411-255X"><img src="https://img.shields.io/badge/ORCID-C9B9E6?style=flat-square&logo=orcid&logoColor=5D497B" /></a>
-&nbsp;
-<a href="mailto:yadav23@iiserb.ac.in"><img src="https://img.shields.io/badge/get_in_touch-EBD8EC?style=flat-square&logo=gmail&logoColor=5D497B" /></a>
+### <img src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Finsta.png" width="34" /> &nbsp; Research & publications
 
-<br><br>
+<img align="right" src="https://img.shields.io/badge/LoResLM_·_EACL_2026-CEBDF0?style=flat-square" />
 
-⁺‧₊˚ ཐི⋆ &nbsp; ✧ &nbsp; ⋆ཋྀ ˚₊‧⁺
+**[Competence Collapse in Code-Mixed Generation](https://aclanthology.org/2026.loreslm-1.3/)**  
+<sub>Sole author · Spectral analysis · Activation steering · [Code & data ↗](https://github.com/SinUbyCosU/Comptence-Collapse-CLAS)</sub>
 
-</div>
+Why does *“Can you explain this?”* sometimes get a better answer than *“Ye explain kar sakte ho?”*  
+I measured an **11.3% drop in instructional quality** across nine architectures and developed CLAS, an inference-time intervention that recovers some of that quality while preserving Hinglish.
 
-<br>
+<img align="right" src="https://img.shields.io/badge/WiNLP_2026-E0C5E8?style=flat-square" />
 
-### 𐙚 &nbsp; hello, stranger
+**[Tug-of-War Tuning](https://aclanthology.org/2026.winlp-main.1/)**  
+<sub>Sole author · Parameter-efficient fine-tuning · Zero-shot NER</sub>
 
-I'm Tanushree, an undergraduate at IISER Bhopal.
+Across 14 target languages, LoRA outperformed full fine-tuning by roughly **7 F1 points** on average. Interestingly, the rank that worked best for English was higher than the one that transferred best.
 
-I switch between Hindi and English mid-sentence so often that I eventually made it a research problem.
+<img align="right" src="https://img.shields.io/badge/★_Best_Paper-F1D49D?style=flat-square" />
 
-I like looking inside language models, figuring out why they behave the way they do and occasionally making them behave a little differently.
+**Lost in Translation, Found in Evaluation**  
+<sub>IEEE PuneCon 2025 · Multilingual jailbreak detection · AI safety</sub>
 
-Lately, I've been particularly curious about how neural networks learn, remember and forget.
+Evaluated jailbreak detection across **49 languages**, looking at how well safety classifiers generalise beyond the languages they were trained on.
 
-<br>
+### <img src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Plumette.png" width="32" /> &nbsp; Things I've worked on
 
-<div align="center">
+| Project | A little context |
+|:---|:---|
+| **[The Romance Anchor](https://github.com/SinUbyCosU/Centrality-Rotation-and-the-Romance-Anchor)** | Comparing the geometry of safety steering vectors across 20 LLMs, 8 model families and 11 languages. |
+| **[Playing with the Fourth Dimension](https://github.com/SinUbyCosU/PLaying-with-the-4th-Dimension-)** | Can you move a simulated hand along a fourth spatial axis by manipulating hidden activations alone? |
+| **[Sunspots & Umbral Flashes](https://github.com/SinUbyCosU/IITD-Internship-Solar-Flares)** | Reconstructing solar wave dynamics from multi-wavelength AIA and HMI observations at IIT Delhi. [Blog ↗](https://medium.com/@yadav23/chasing-solar-flares-and-losing-sanity-a-summer-with-sharmas-paper-8fd650abf475) |
+| **[Birds of IISER Bhopal](https://github.com/SinUbyCosU/Deep-Learning-Project)** | A TinyML dataset for 10 local bird species, built from three-second audio clips sampled at 16 kHz. |
+| **[Multimodal Misinformation](https://github.com/SinUbyCosU/MultiModal-NewsScraper-Internship-IITP)** | Building news and fact-checking data pipelines at IIT Patna. |
+| **[A Couple of Games](https://github.com/SinUbyCosU/Game)** | Shooting games, monster battles and the little creatures wandering around this README. |
 
-⋆｡°✩ &nbsp; ─────────── &nbsp; ☽ &nbsp; ─────────── &nbsp; ✩°｡⋆
+<sub>[Explore all repositories ↗](https://github.com/SinUbyCosU?tab=repositories)</sub>
 
-</div>
+### ✦ &nbsp; Tools of the trade
 
-<br>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,cpp,matlab,linux,git,latex,godot&theme=dark" height="36" alt="Technical stack" />
 
-### ୨୧ &nbsp; research & publications
-
-<br>
-
-<img align="right" src="https://img.shields.io/badge/EACL_2026-C4B5E8?style=flat-square" />
-
-**[Competence Collapse in Code-Mixed Generation](https://aclanthology.org/2026.loreslm-1.3/)**
-
-*Spectral Evidence and Mechanistic Recovery via Cross-Lingual Activation Steering*
-
-<sub>LoResLM 2026 &nbsp; · &nbsp; Sole Author</sub>
-
-> Why does *“Can you explain this?”* sometimes get a better answer than *“Ye explain kar sakte ho?”*
-
-I study this gap across nine model architectures and explore how activation steering can help recover lost competence.
-
-<a href="https://aclanthology.org/2026.loreslm-1.3/"><img src="https://img.shields.io/badge/↗_Paper-9B86C4?style=flat-square" /></a>
-<a href="https://github.com/SinUbyCosU/Comptence-Collapse-CLAS"><img src="https://img.shields.io/badge/↗_Code_&_Data-76689E?style=flat-square" /></a>
-
-<br><br>
-
-<img align="right" src="https://img.shields.io/badge/WiNLP_2026-D8BCE0?style=flat-square" />
-
-**[Tug-of-War Tuning](https://aclanthology.org/2026.winlp-main.1/)**
-
-*Capacity and Cross-Lingual Transfer in Zero-Shot NER*
-
-<sub>WiNLP 2026 &nbsp; · &nbsp; Sole Author</sub>
-
-> How much of a model should we change for it to generalise better across languages?
-
-An investigation into the relationship between trainable capacity and cross-lingual transfer across 14 target languages.
-
-<a href="https://aclanthology.org/2026.winlp-main.1/"><img src="https://img.shields.io/badge/↗_Paper-9B86C4?style=flat-square" /></a>
-
-<br><br>
-
-<img align="right" src="https://img.shields.io/badge/Best_Paper_Award-E7C99B?style=flat-square&logo=googlescholar&logoColor=76542C" />
-
-**Lost in Translation, Found in Evaluation**
-
-*Multilingual Jailbreak Detection Across 49 Languages*
-
-<sub>IEEE PuneCon 2025 &nbsp; · &nbsp; Best Paper Award</sub>
-
-> How safe is a language model when we stop speaking English?
-
-Exploring the limitations of multilingual jailbreak detection across languages with varying resource availability.
-
-<br>
-
-<div align="center">
-
-⋆｡°✩ &nbsp; ─────────── &nbsp; ☽ &nbsp; ─────────── &nbsp; ✩°｡⋆
-
-</div>
-
-<br>
-
-### ✧ &nbsp; little corners of my GitHub
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🔭 &nbsp; [Solar Physics](https://github.com/SinUbyCosU/IITD-Internship-Solar-Flares)
-
-<sub>IIT Delhi · Summer 2025</sub>
-
-Sunspots, solar observations and the rather beautiful mathematics of aligning images of the Sun.
-
-`Python` `SunPy` `Astropy`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🪐 &nbsp; [The Fourth Dimension](https://github.com/SinUbyCosU/PLaying-with-the-4th-Dimension-)
-
-<sub>Independent Experiment</sub>
-
-Playing with four-dimensional representations inside neural networks through activation steering.
-
-`Neural Networks` `Geometry`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🪻 &nbsp; [The Romance Anchor](https://github.com/SinUbyCosU/Centrality-Rotation-and-the-Romance-Anchor)
-
-<sub>Multilingual Interpretability</sub>
-
-Exploring the geometry of safety alignment across 20 models and 11 languages.
-
-`LLMs` `Representation Geometry`
-
-</td>
-<td width="50%" valign="top">
-
-#### 📰 &nbsp; [Multimodal Misinformation](https://github.com/SinUbyCosU/MultiModal-NewsScraper-Internship-IITP)
-
-<sub>IIT Patna</sub>
-
-Building tools to collect and organise news articles and fact-checking datasets.
-
-`Python` `Data Engineering`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🕊️ &nbsp; [Birds of IISER Bhopal](https://github.com/SinUbyCosU/Deep-Learning-Project)
-
-<sub>TinyML · Deep Learning</sub>
-
-Turning recordings of birds on campus into a dataset for audio classification.
-
-`Audio` `TinyML`
-
-</td>
-<td width="50%" valign="top">
-
-#### 👾 &nbsp; [Little Games](https://github.com/SinUbyCosU/Game)
-
-<sub>Somewhere it all started</sub>
-
-A couple of games I made for fun. The shooting game is still my favourite.
-
-`Pygame` `Godot`
-
-</td>
-</tr>
-</table>
-
-<div align="right">
-
-<sub>[browse everything else ↗](https://github.com/SinUbyCosU?tab=repositories)</sub>
-
-</div>
-
-<br>
-
-### ⋆ &nbsp; my toolbox
-
-<div align="center">
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,matlab&theme=dark" />
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=cpp,c,git,linux,latex,godot&theme=dark" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Hugging_Face-E6D9F4?style=flat-square&logo=huggingface&logoColor=634E80" />
-<img src="https://img.shields.io/badge/NumPy-DACCEC?style=flat-square&logo=numpy&logoColor=634E80" />
-<img src="https://img.shields.io/badge/Pandas-CDBDE5?style=flat-square&logo=pandas&logoColor=634E80" />
-<img src="https://img.shields.io/badge/SciPy-C0ADDE?style=flat-square&logo=scipy&logoColor=634E80" />
-<img src="https://img.shields.io/badge/Matplotlib-B39BD7?style=flat-square" />
-
-<br><br>
+**ML & scientific computing** &nbsp; `Transformers` `PEFT` `NumPy` `SciPy` `Pandas` `SunPy`  
+**Methods** &nbsp; `Activation steering` `Representation probing` `Spectral analysis` `LoRA`
 
 <details>
-<summary><sub>the nerdier details ↓</sub></summary>
+<summary><b>What I'm curious about lately</b></summary>
 
-<br>
-
-| | |
-|:---|:---|
-| **Architectures** | BERT, XLM-R, IndicBERT, MuRIL, LLaMA, Mistral |
-| **Methods** | Activation Steering, Spectral Analysis, PEFT, Representation Probing |
-| **Currently exploring** | Continual Learning, Representation Geometry, Interpretability |
-| **Spoken languages** | English, Hindi, German (occasionally comprehensible) |
+- How much can we change a model's behaviour without updating its weights?
+- Does a multilingual model represent the same concept differently across languages?
+- Can a network keep learning without endlessly growing in size?
+- What exactly survives in a representation after catastrophic forgetting?
 
 </details>
 
-</div>
+---
 
-<br>
+<img align="right" src="https://komarev.com/ghpvc/?username=SinUbyCosU&label=profile%20views&color=9981C4&style=flat-square" alt="Profile views" />
 
-<div align="center">
+**away from the keyboard** &nbsp; ✧
 
-⋆｡°✩ &nbsp; ─────────── &nbsp; ☽ &nbsp; ─────────── &nbsp; ✩°｡⋆
+Fiction, long walks, ridiculously blue lakes, little films and a very strong opinion about paneer sushi.
 
-</div>
-
-<br>
-
-### ☁︎ &nbsp; a little more human
-
-I like fiction, long walks, ridiculously blue lakes and blank journals that actually stay open.
-
-I'm trying to take more pictures, make more little films and spend less time saving things for *someday*.
-
-I also happen to be a very enthusiastic advocate for paneer sushi.
-
-<br>
+Still looking for a blank journal that stays open on its own.
 
 <div align="center">
 
-🌷 &nbsp; 📖 &nbsp; 🎐 &nbsp; ⛰️ &nbsp; 📷
+$\displaystyle \sin(u)\,/\,\cos(u) = \tan(u)$
 
-<br><br>
-
-*“I can’t tell you how thankful I am for our little infinity.”*
-
-<sub>— John Green</sub>
-
-<br><br><br>
-
-<img src="https://komarev.com/ghpvc/?username=SinUbyCosU&label=lovely%20people%20passing%20by&color=AB93CE&style=flat-square" alt="Profile views" />
-
-<br><br>
-
-<sub>thanks for stopping by ♡</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E8D5F5,35:C9B6E4,70:A995D2,100:8274B8&height=115&section=footer" />
+<sub>yes, that's where the username comes from.</sub>
 
 </div>
