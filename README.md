@@ -3,124 +3,105 @@
   <img align="middle" width="66%" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&weight=600&size=66&duration=1600&pause=1000&color=9873D3&center=true&vCenter=true&repeat=false&width=620&height=108&lines=Tanushree+Yadav" alt="Tanushree Yadav">
   <a href="https://github.com/SinUbyCosU/Game"><img align="middle" width="15%" src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Draem.png" alt="Draem"></a>
   <br>
-  <b>Data Science &amp; Engineering</b> <b>✦&nbsp;IISER&nbsp;Bhopal</b>
-  <br>
-  <sub>multilingual NLP · mechanistic interpretability · continual learning</sub>
+  <b>Hi, I'm Tanu.</b> I study Data Science at <b>IISER&nbsp;Bhopal</b>.<br>
+  <sub><a href="https://aclanthology.org/people/tanushree-ravindra-pratap-yadav/">ACL Anthology</a> &nbsp; ✦ &nbsp; <a href="https://orcid.org/0009-0004-0411-255X">ORCID</a> &nbsp; ✦ &nbsp; <a href="https://medium.com/@yadav23">Medium</a> &nbsp; ✦ &nbsp; <a href="mailto:yadav23@iiserb.ac.in">Email</a></sub>
+</p>
+
+I have a slightly inconvenient habit of getting curious about things that have absolutely nothing to do with whatever I'm supposed to be doing. Somewhere along the way, that has taken me from studying [sunspots](https://medium.com/@yadav23/chasing-solar-flares-and-losing-sanity-a-summer-with-sharmas-paper-8fd650abf475) to looking inside [language models](https://github.com/SinUbyCosU/Comptence-Collapse-CLAS).
+
+> Currently very interested in **how neural networks forget things**.<br>
+> *Occasionally concerned about how well I relate.*
+
+<p align="center">
+  <img height="34" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&weight=600&size=28&duration=1&pause=1000&color=9873D3&center=true&vCenter=true&repeat=false&width=110&height=36&lines=Papers" alt="Papers">
+</p>
+
+### `01` &nbsp; Why do I have to ask in English?
+
+> I'd quite like *“ye step kaise aaya?”* to get as good an explanation as *“how did you get this step?”*<br>
+> Turns out there's a measurable difference. I went looking for it inside the model and found a way to recover some of the lost performance through activation steering.<br>
+> <sub>[LoResLM @ EACL 2026](https://aclanthology.org/2026.loreslm-1.3/) &nbsp; · &nbsp; [Code & data](https://github.com/SinUbyCosU/Comptence-Collapse-CLAS)</sub>
+
+### `02` &nbsp; How much fine-tuning is too much fine-tuning?
+
+> I trained models on English and evaluated them on **14 other languages**. Somewhere between changing almost nothing and changing everything, things worked surprisingly well.<br>
+> <sub>[WiNLP 2026](https://aclanthology.org/2026.winlp-main.1/) &nbsp; · &nbsp; [PDF](https://aclanthology.org/2026.winlp-main.1.pdf)</sub>
+
+### `03` &nbsp; Does a jailbreak get lost in translation?
+
+> I wanted to know whether a detector that recognises a jailbreak in English would recognise it in another language. **Forty-nine languages later**, I had a paper.<br>
+> <sub>IEEE PuneCon 2025 &nbsp; · &nbsp; 🏆 Best Paper Award</sub>
+
+<p align="center">
+  <img height="34" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&weight=600&size=28&duration=1&pause=1000&color=9873D3&center=true&vCenter=true&repeat=false&width=140&height=36&lines=Projects" alt="Projects">
+</p>
+
+<table>
+<tr>
+<td width="460" align="center" valign="top">
+<img height="44" src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Atrox.png" alt=""><br>
+<b><a href="https://github.com/SinUbyCosU/Centrality-Rotation-and-the-Romance-Anchor">The Romance Anchor</a></b><br>
+<sub>Do language models have a favourite<br>language to think about safety in?</sub>
+</td>
+<td width="460" align="center" valign="top">
+<img height="44" src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Friolera.png" alt=""><br>
+<b><a href="https://github.com/SinUbyCosU/PLaying-with-the-4th-Dimension-">The Fourth Dimension</a></b><br>
+<sub>I tried moving a virtual hand through<br>a dimension I can't visualise.</sub>
+</td>
+</tr>
+<tr>
+<td width="460" align="center" valign="top">
+<img height="44" src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Sparchu.png" alt=""><br>
+<b><a href="https://github.com/SinUbyCosU/IITD-Internship-Solar-Flares">Solar Physics</a></b><br>
+<sub>A summer at IIT Delhi, two figures<br>to reproduce and a Sun that wouldn't sit still.</sub>
+</td>
+<td width="460" align="center" valign="top">
+<img height="44" src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Jacana.png" alt=""><br>
+<b><a href="https://github.com/SinUbyCosU/Deep-Learning-Project">Birds of IISER Bhopal</a></b><br>
+<sub>Koels, bulbuls and eight other campus<br>regulars, three seconds at a time.</sub>
+</td>
+</tr>
+<tr>
+<td width="460" align="center" valign="top">
+<img height="44" src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Plumette.png" alt=""><br>
+<b><a href="https://github.com/SinUbyCosU/MultiModal-NewsScraper-Internship-IITP">Multimodal Misinformation</a></b><br>
+<sub>A collection of news stories, images<br>and fact-checks put together at IIT Patna.</sub>
+</td>
+<td width="460" align="center" valign="top">
+<img height="44" src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Finsta.png" alt=""><br>
+<b><a href="https://github.com/SinUbyCosU/Game">Little Games</a></b><br>
+<sub>Where all the little creatures on this page originally lived.<br>The shooting game is still my favourite.</sub>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img width="58%" src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,cpp,matlab,linux,git,latex,godot&theme=dark" alt="Technical stack">
 </p>
 
 <p align="center">
-  <a href="https://aclanthology.org/people/tanushree-ravindra-pratap-yadav/"><img height="18" src="https://img.shields.io/badge/ACL_Anthology-DACBF2?style=flat-square&logo=academia&logoColor=574775" alt="ACL Anthology"></a>
-  <a href="https://orcid.org/0009-0004-0411-255X"><img height="18" src="https://img.shields.io/badge/ORCID-C7B6E6?style=flat-square&logo=orcid&logoColor=574775" alt="ORCID"></a>
-  <a href="https://medium.com/@yadav23"><img height="18" src="https://img.shields.io/badge/Medium-E8D7EE?style=flat-square&logo=medium&logoColor=574775" alt="Medium"></a>
-  <a href="mailto:yadav23@iiserb.ac.in"><img height="18" src="https://img.shields.io/badge/Email-F0D5E3?style=flat-square&logo=gmail&logoColor=574775" alt="Email"></a>
+  <img height="34" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&weight=600&size=28&duration=1&pause=1000&color=9873D3&center=true&vCenter=true&repeat=false&width=156&height=36&lines=Elsewhere" alt="Elsewhere">
 </p>
-
-### hey, i'm tanushree 𖦹
-
-I switch between Hindi and English mid-sentence so often that I ended up writing a paper about it.
-
-I like poking around inside neural networks, figuring out what they've learnt, where they've stored it and how much trouble I can cause by changing a few activations.
-
-Currently working on **continual learning** and the rather inconvenient tendency of neural networks to forget.
-
-### <img src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Finsta.png" width="34" /> &nbsp; Research & publications
-
-<img align="right" src="https://img.shields.io/badge/LoResLM_·_EACL_2026-CEBDF0?style=flat-square" />
-
-**[Competence Collapse in Code-Mixed Generation](https://aclanthology.org/2026.loreslm-1.3/)**  
-*Spectral Evidence and Mechanistic Recovery via Cross-Lingual Activation Steering*  
-<sub>Single author &nbsp;·&nbsp; [Paper ↗](https://aclanthology.org/2026.loreslm-1.3/) &nbsp;·&nbsp; [Code & Data ↗](https://github.com/SinUbyCosU/Comptence-Collapse-CLAS)</sub>
-
-Why does *“Can you explain this?”* sometimes get a better answer than *“Ye explain kar sakte ho?”*
-
-I measured an **11.3% drop in instructional quality** across nine architectures and developed CLAS, an inference-time intervention that recovers some of that quality while preserving Hinglish.
-
-`Activation Steering` `Spectral Analysis` `Multilingual LLMs`
-
-<img align="right" src="https://img.shields.io/badge/WiNLP_2026-E0C5E8?style=flat-square" />
-
-**[Tug-of-War Tuning](https://aclanthology.org/2026.winlp-main.1/)**  
-*Capacity and Cross-Lingual Transfer in Zero-Shot NER*  
-<sub>Single author &nbsp;·&nbsp; [Paper ↗](https://aclanthology.org/2026.winlp-main.1/)</sub>
-
-Across 14 target languages, LoRA outperformed full fine-tuning by roughly **7 F1 points** on average. Interestingly, the rank that worked best for English was higher than the one that transferred best.
-
-`PEFT` `LoRA` `Cross-Lingual Transfer` `Zero-Shot NER`
-
-<img align="right" src="https://img.shields.io/badge/★_Best_Paper_Award-F1D49D?style=flat-square" />
-
-**Lost in Translation, Found in Evaluation**  
-*Multilingual Jailbreak Detection Across 49 Languages*  
-<sub>IEEE PuneCon 2025</sub>
-
-Investigated how well jailbreak detectors generalise across **49 languages** and what happens to their reliability as we move beyond high-resource languages.
-
-`AI Safety` `Jailbreak Detection` `Multilingual Evaluation`
-
-### <img src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Plumette.png" width="32" /> &nbsp; Things I've worked on
-
-| Project | What I did |
-|:---|:---|
-| **[The Romance Anchor](https://github.com/SinUbyCosU/Centrality-Rotation-and-the-Romance-Anchor)** | Compared the geometry of safety steering vectors across 20 LLMs, 8 model families and 11 languages. |
-| **[Playing with the Fourth Dimension](https://github.com/SinUbyCosU/PLaying-with-the-4th-Dimension-)** | Can you move a simulated hand along a fourth spatial axis by manipulating hidden activations alone? |
-| **[Sunspots & Umbral Flashes](https://github.com/SinUbyCosU/IITD-Internship-Solar-Flares)** | Reconstructed solar wave dynamics from multi-wavelength AIA and HMI observations at IIT Delhi. [Blog ↗](https://medium.com/@yadav23/chasing-solar-flares-and-losing-sanity-a-summer-with-sharmas-paper-8fd650abf475) |
-| **[Birds of IISER Bhopal](https://github.com/SinUbyCosU/Deep-Learning-Project)** | Built a TinyML dataset for 10 local bird species using three-second audio clips sampled at 16 kHz. |
-| **[Multimodal Misinformation](https://github.com/SinUbyCosU/MultiModal-NewsScraper-Internship-IITP)** | Built data collection pipelines for news articles and fact-checking datasets at IIT Patna. |
-| **[A Couple of Games](https://github.com/SinUbyCosU/Game)** | Shooting games, monster battles and the little creatures wandering around this README. |
-
-<div align="right">
-<sub><a href="https://github.com/SinUbyCosU?tab=repositories">explore all repositories ↗</a></sub>
-</div>
-
-### <img src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Sparchu.png" width="30" /> &nbsp; Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,cpp,matlab,linux,git,latex,godot&theme=dark" width="75%" alt="Technical stack" />
+I'm rather fond of fiction, ridiculously blue lakes, long walks and recording little bits of life that I'll probably feel nostalgic about someday.<br>
+I <a href="https://medium.com/@yadav23">write occasionally</a>, take far too many pictures and have a very soft spot for paneer sushi.<br>
+<sub><i>Currently accepting recommendations for blank journals that actually stay open on their own.</i></sub>
 </p>
-
-| | |
-|:---|:---|
-| **Languages** | Python, C++, C, SQL, MATLAB |
-| **ML & Deep Learning** | PyTorch, TensorFlow, Scikit-learn, Hugging Face, PEFT |
-| **Scientific Computing** | NumPy, SciPy, Pandas, Matplotlib, SunPy, Astropy |
-| **Architectures** | BERT, XLM-R, IndicBERT, MuRIL, LLaMA, Mistral |
-| **Methods** | Activation steering, representation probing, spectral analysis, LoRA |
-
-<details>
-<summary><b>✧ &nbsp; Questions occupying my brain lately</b></summary>
-
-- How much can we change a model's behaviour without updating its weights?
-- Does a multilingual model represent the same concept differently across languages?
-- Can a network keep learning without endlessly growing in size?
-- What actually survives in a representation after catastrophic forgetting?
-- How much of a model's apparent inability is really an accessibility problem?
-
-</details>
-
-### <img src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Jacana.png" width="32" /> &nbsp; Outside of research
-
-I like fiction, long walks, ridiculously blue lakes and making little films.
-
-I have unusually strong opinions about paneer sushi and an ongoing search for a blank journal that stays open on its own.
-
-I occasionally write about things I've learnt the hard way.
-
-<img src="https://img.shields.io/badge/Medium-E6D5EF?style=flat-square&logo=medium&logoColor=594775" align="left" alt="Medium" />
-
-[Chasing Solar Flares and Losing Sanity — A Summer with Sharma's Paper](https://medium.com/@yadav23/chasing-solar-flares-and-losing-sanity-a-summer-with-sharmas-paper-8fd650abf475)
-
----
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Friolera.png" width="42" alt="Friolera" />
+<details>
+<summary><b>And what's with the username?</b></summary>
 
-$\displaystyle \frac{\sin(u)}{\cos(u)}=\tan(u)$
+$$\frac{\sin(u)}{\cos(u)}=\tan(u)$$
 
-<sub>yes, that's where the username comes from.</sub>
+I was quite pleased with myself when I came up with that one.
 
-<br><br>
+</details>
 
-<img src="https://komarev.com/ghpvc/?username=SinUbyCosU&label=profile%20views&color=9981C4&style=flat-square" alt="Profile views" />
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=SinUbyCosU&label=profile%20views&color=9981C4&style=flat-square" alt="Profile views">
 
 </div>
