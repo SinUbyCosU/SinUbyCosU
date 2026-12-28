@@ -3,7 +3,7 @@
   <img align="middle" width="66%" src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&weight=600&size=66&duration=1600&pause=1000&color=9873D3&center=true&vCenter=true&repeat=false&width=620&height=108&lines=Tanushree+Yadav" alt="Tanushree Yadav">
   <a href="https://github.com/SinUbyCosU/Game"><img align="middle" width="15%" src="https://raw.githubusercontent.com/SinUbyCosU/Game/main/Game2.py/Draem.png" alt="Draem"></a>
   <br>
-  <b>Hi, I'm Tanu.</b> I study Data Science at <b>IISER&nbsp;Bhopal</b>.<br>
+  <b>Hi, I'm Tanushree.</b> I study Data Science at <b>IISER&nbsp;Bhopal</b>.<br>
   <sub><a href="https://aclanthology.org/people/tanushree-ravindra-pratap-yadav/">ACL Anthology</a> &nbsp; ✦ &nbsp; <a href="https://orcid.org/0009-0004-0411-255X">ORCID</a> &nbsp; ✦ &nbsp; <a href="https://medium.com/@yadav23">Medium</a> &nbsp; ✦ &nbsp; <a href="mailto:yadav23@iiserb.ac.in">Email</a></sub>
 </p>
 
