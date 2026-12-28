@@ -84,7 +84,7 @@ I have a slightly inconvenient habit of getting curious about things that have a
 </p>
 
 <p align="center">
-I'm rather fond of fiction, ridiculously blue lakes and even bluier skies, long walks and recording little bits of life that I'll probably feel nostalgic about someday.<br>
+I'm rather fond of fiction, ridiculously blue lakes and even bluier skies, long alone nature walks and recording little bits of life that I'll probably feel nostalgic about someday.<br>
 I <a href="https://medium.com/@yadav23">write occasionally</a>, take far too many pictures and have a very soft spot for paneer sushi.<br>
 <sub><i>Currently accepting recommendations for blank journals that actually stay open on their own.</i></sub>
 </p>
